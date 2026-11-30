@@ -6,7 +6,7 @@ title: "Formalize L versus NL in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/l-versus-nl/#step-pm-090-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of L versu
 ### Unlocks
 
 - [[programs/l-versus-nl/pm-090-frontier|Map barriers, subcases & attack frontier for L versus NL]]
+- [[programs/l-versus-nl/frt_09777fe37852|Push the frontier: L versus NL]]
 
 <!-- agihome:end -->
 

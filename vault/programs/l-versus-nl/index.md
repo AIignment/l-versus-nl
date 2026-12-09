@@ -29,6 +29,8 @@ Determine whether every language decidable by a nondeterministic Turing machine 
 - [[programs/l-versus-nl/pm-090-frontier|Map barriers, subcases & attack frontier for L versus NL]] `verified` · w30
 - [[programs/l-versus-nl/frt_09777fe37852|Push the frontier: L versus NL]] `verified` · w60
 - [[programs/l-versus-nl/task_d0db0a820e224cf9|Prove a space lower bound for compositional reachability summaries]] `verified` · w10
+- [[programs/l-versus-nl/frt_32594594b38b|Push the frontier: L versus NL]] `verified` · w60
+- [[programs/l-versus-nl/task_ca487be3b9dee147|Replace the global branching bound by a bound along a witness]] `verified` · w10
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Prove a space lower bound for compositional reachability summaries"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 2
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/l-versus-nl/#step-task_d0db0a820e224cf9"
@@ -33,6 +33,7 @@ In the one-pass model with fixed named boundary vertices, construct prefixes enc
 ### Unlocks
 
 - [[programs/l-versus-nl/frt_32594594b38b|Push the frontier: L versus NL]]
+- [[programs/l-versus-nl/frt_2ce8bb83a649|Push the frontier: L versus NL]]
 
 <!-- agihome:end -->
 

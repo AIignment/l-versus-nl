@@ -6,7 +6,7 @@ title: "Replace the global branching bound by a bound along a witness"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/l-versus-nl/#step-task_ca487be3b9dee147"
@@ -29,6 +29,10 @@ Give a deterministic algorithm that enumerates choices only for branch encounter
 ### Requires
 
 - [[programs/l-versus-nl/frt_32594594b38b|Push the frontier: L versus NL]]
+
+### Unlocks
+
+- [[programs/l-versus-nl/frt_2ce8bb83a649|Push the frontier: L versus NL]]
 
 <!-- agihome:end -->
 

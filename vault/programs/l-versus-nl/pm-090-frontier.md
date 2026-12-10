@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for L versus NL"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 4
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/l-versus-nl/#step-pm-090-frontier"
@@ -34,6 +34,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/l-versus-nl/frt_09777fe37852|Push the frontier: L versus NL]]
 - [[programs/l-versus-nl/frt_32594594b38b|Push the frontier: L versus NL]]
+- [[programs/l-versus-nl/frt_2ce8bb83a649|Push the frontier: L versus NL]]
 
 <!-- agihome:end -->
 

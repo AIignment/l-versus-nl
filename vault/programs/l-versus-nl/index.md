@@ -31,6 +31,9 @@ Determine whether every language decidable by a nondeterministic Turing machine 
 - [[programs/l-versus-nl/task_d0db0a820e224cf9|Prove a space lower bound for compositional reachability summaries]] `verified` · w10
 - [[programs/l-versus-nl/frt_32594594b38b|Push the frontier: L versus NL]] `verified` · w60
 - [[programs/l-versus-nl/task_ca487be3b9dee147|Replace the global branching bound by a bound along a witness]] `verified` · w10
+- [[programs/l-versus-nl/frt_2ce8bb83a649|Push the frontier: L versus NL]] `verified` · w60
+- [[programs/l-versus-nl/task_06f7b518518bfe4c|Recognize and solve symmetric forced-chain kernels in logspace]] `verified` · w10
+- [[programs/l-versus-nl/task_817541db706ffffc|Handle a bounded number of asymmetric arcs after contraction]] `verified` · w10
 
 <!-- agihome:end -->
 
